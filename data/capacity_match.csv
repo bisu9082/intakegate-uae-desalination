@@ -1,0 +1,29 @@
+fgic_name,emirate,operator,capacity_value,unit,capacity_m3d,source,status
+Taweelah A1,Abu Dhabi,EWEC,382000,m3d,382000,EWEC Statistical Report 2025,operating
+Taweelah B,Abu Dhabi,EWEC,727000,m3d,727000,EWEC Statistical Report 2025,operating
+Shuweihat S2,Abu Dhabi,EWEC,455000,m3d,455000,EWEC Statistical Report 2025,operating
+Umm Al Nar,Abu Dhabi,EWEC,429000,m3d,429000,EWEC Statistical Report 2025,operating
+Al Mirfa,Abu Dhabi,EWEC,239000,m3d,239000,EWEC Statistical Report 2025 (Mirfa 1),operating
+Fujairah F1,Fujairah,EWEC,591000,m3d,591000,EWEC Statistical Report 2025,operating (Gulf of Oman)
+Fujairah F2,Fujairah,EWEC,591000,m3d,591000,EWEC Statistical Report 2025,operating (Gulf of Oman)
+Taweelah A2,Abu Dhabi,EWEC,0,m3d,0,EWEC SoFCR 2022-2028,closed Oct 2021
+Shuweihat S1,Abu Dhabi,EWEC,0,m3d,0,EWEC Statistical Report 2025 (2026 table),contract expired Jun 2025
+Jebel Ali MSF D,Dubai,DEWA,34.5,MIGD,156840,DEWA Annual Statistics 2025,operating
+Jebel Ali MSF E,Dubai,DEWA,25,MIGD,113652,DEWA Annual Statistics 2025,operating
+Jebel Ali MSF G,Dubai,DEWA,81,MIGD,368233,DEWA Annual Statistics 2025,operating
+Jebel Ali RO Station G,Dubai,DEWA,0,MIGD,0,DEWA Annual Statistics 2025,duplicate coordinate of Station G
+Jebel Ali MSF K,Dubai,DEWA,96,MIGD,436425,DEWA Annual Statistics 2025,operating
+Jebel Ali MSF L,Dubai,DEWA,119.5,MIGD,543258,DEWA Annual Statistics 2025 (Ph I 67.5 + Ph II 52),operating
+Jebel Ali MSF M,Dubai,DEWA,134,MIGD,609176,DEWA Annual Statistics 2025,operating
+Al Zawra RO I,Ajman,EtihadWE,6,MIGD,27277,EtihadWE Annual Statistical Report 2025,operating
+Al Zawra RO II,Ajman,EtihadWE,3,MIGD,13638,EtihadWE Annual Statistical Report 2025,operating
+Al Zawra RO III,Ajman,EtihadWE,7,MIGD,31823,EtihadWE Annual Statistical Report 2025,operating
+Al Zawra RO IV,Ajman,EtihadWE,10,MIGD,45461,EtihadWE Annual Statistical Report 2025,operating
+Ghalilah RO I,Ras Al Khaimah,EtihadWE,3,MIGD,13638,EtihadWE Annual Statistical Report 2025,operating
+Ghalilah RO II,Ras Al Khaimah,EtihadWE,15,MIGD,68191,EtihadWE Annual Statistical Report 2025,operating
+Ajman RO,Ajman,EtihadWE,0,MIGD,0,EtihadWE Annual Statistical Report 2025,out of service since 2022
+Ajman Power Plant,Ajman,EtihadWE,0,MIGD,0,EtihadWE Annual Statistical Report 2025,decommissioned 2023
+Umm Al Quwain RO A,Umm Al Quwain,EtihadWE,0,MIGD,0,EtihadWE Annual Statistical Report 2025,out of service since 2022
+Umm Al Quwain RO B,Umm Al Quwain,EtihadWE,0,MIGD,0,EtihadWE Annual Statistical Report 2025,out of service since 2022
+Burairat RO,Ras Al Khaimah,EtihadWE,0,MIGD,0,EtihadWE Annual Statistical Report 2025,out of service since 2022
+Nakheel Power Plant,Ras Al Khaimah,EtihadWE,0,MIGD,0,EtihadWE Annual Statistical Report 2025,MED out of service since 2021
