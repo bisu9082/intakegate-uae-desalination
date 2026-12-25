@@ -6,6 +6,10 @@ Data, code and figures supporting:
 > composition and public-data limits in the correlated outage exposure of the
 > United Arab Emirates desalination fleet.* Submitted to *Desalination*, 2026.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25628993.svg)](https://doi.org/10.5281/zenodo.25628993)
+
+Archived at Zenodo: **https://doi.org/10.5281/zenodo.25628993**
+
 Licence: **CC BY 4.0** (see `LICENSE`).
 
 ---

@@ -12,3 +12,6 @@ authors:
     given-names: Ku
     orcid: "https://orcid.org/0000-0001-8739-218X"
 license: CC-BY-4.0
+doi: "10.5281/zenodo.25628993"
+repository-code: "https://github.com/bisu9082/intakegate-uae-desalination"
+version: "1.0.0"
