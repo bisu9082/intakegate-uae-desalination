@@ -2,16 +2,13 @@ import matplotlib; matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import numpy as np
 MIGD=4546.09
-INV=[("Umm Al Nar","Abu Dhabi",0.40e6,0.03e6,0),
-     ("Taweelah A1","Abu Dhabi",0.15e6,0.24e6,0),
-     ("Taweelah B","Abu Dhabi",0.74e6,0,0),
-     ("Shuweihat 2","Abu Dhabi",0.46e6,0,0),
-     ("Mirfa","Abu Dhabi",0,0.10e6,0.69e6),
-     ("Taweelah RO","Abu Dhabi",0,0,0.91e6),
-     ("Jebel Ali + Palm","Dubai",427*MIGD,0,68*MIGD),
-     ("EtihadWE own","Northern emirates",0,0,44*MIGD),
-     ("NAQA'A","Northern emirates",0,0,150*MIGD),
-     ("Al Layyah","Sharjah",0,63.5*MIGD,0)]
+# Process composition is read from ../data/process_split.csv, which carries the
+# operator-published split (EWEC technology table, DEWA, EtihadWE) one row per
+# plant. It is NOT hardcoded here: an earlier hardcoded table merged Mirfa with
+# Mirfa 2 and assigned Mirfa's MED component to RO.
+import csv, io as _io
+INV=[(r['plant'], r['emirate'], float(r['msf_m3d']), float(r['med_m3d']), float(r['ro_m3d']))
+     for r in csv.DictReader(_io.open('../data/process_split.csv', encoding='utf-8'))]
 MSF=sum(r[2] for r in INV); MED=sum(r[3] for r in INV); RO=sum(r[4] for r in INV); T=MSF+MED+RO
 RES=170280+50*MIGD; JEBEL=490*MIGD
 em={}
@@ -29,7 +26,7 @@ for i,t in enumerate(['MSF','MED','RO']):
     ax[0].bar(x,v,bottom=bot,color=cols[t],label=t,width=.56); bot+=v
 ax[0].set_xticks(x); ax[0].set_xticklabels(lab,fontsize=8.5)
 ax[0].set_ylabel('Gulf-facing capacity (million m$^3$/day)')
-ax[0].set_title('(a) Technology mix of the Gulf-facing UAE fleet',fontsize=10,loc='left')
+ax[0].set_title('(a) Process mix of the Gulf-facing UAE fleet',fontsize=10,loc='left')
 ax[0].legend(fontsize=8.5,frameon=False,loc='upper right'); ax[0].grid(axis='y',alpha=.25,lw=.5)
 ax[0].set_ylim(0,4.15)
 for i,o in enumerate(order):

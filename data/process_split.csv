@@ -1,0 +1,15 @@
+plant,emirate,msf_m3d,med_m3d,ro_m3d,total_m3d,source,note
+Umm Al Nar,Abu Dhabi,400000,30000,0,430000,EWEC Statistical Report 2025 Desalination Capacity by Technology (2026),
+Taweelah A1,Abu Dhabi,150000,240000,0,390000,EWEC Statistical Report 2025 Desalination Capacity by Technology (2026),
+Taweelah A2,Abu Dhabi,0,0,0,0,EWEC Statistical Report 2025 Desalination Capacity by Technology (2026),no 2026 entry; closed Oct 2021
+Taweelah B,Abu Dhabi,740000,0,0,740000,EWEC Statistical Report 2025 Desalination Capacity by Technology (2026),MSF confirmed by ADWEC plant description
+Taweelah RO,Abu Dhabi,0,0,910000,910000,EWEC Statistical Report 2025 Desalination Capacity by Technology (2026),absent from FGIC registry
+Shuweihat S1,Abu Dhabi,0,0,0,0,EWEC Statistical Report 2025 Desalination Capacity by Technology (2026),0.00 in 2026 table; contract expired Jun 2025
+Shuweihat S2,Abu Dhabi,460000,0,0,460000,EWEC Statistical Report 2025 Desalination Capacity by Technology (2026),MSF confirmed by Doosan supply record and operator description
+Mirfa,Abu Dhabi,100000,140000,0,240000,EWEC Statistical Report 2025 Desalination Capacity by Technology (2026),thermal only; MIPCO New Mirfa
+Mirfa 2 RO,Abu Dhabi,0,0,550000,550000,EWEC Statistical Report 2025 Desalination Capacity by Technology (2026),standalone RO; absent from FGIC registry
+Jebel Ali complex,Dubai,1941180,0,286404,2227584,DEWA Annual Statistics 2025 (427 MIGD MSF + 63 MIGD SWRO),
+Palm Jumeirah SWRO,Dubai,0,0,22730,22730,DEWA Annual Statistics 2025 (5 MIGD SWRO),separate from the Jebel Ali complex; absent from FGIC registry
+EtihadWE own plants,Northern emirates,0,0,200028,200028,EtihadWE Annual Statistical Report 2025 (44 MIGD),Al Zawra and Ghalilah
+NAQA'A,Northern emirates,0,0,681900,681900,EtihadWE Annual Statistical Report 2025 (150 MIGD),absent from FGIC registry
+Al Layyah,Sharjah,0,288677,0,288677,GCC Desalination Experts Group 2014; AGSIW 2020 (63.5 MIGD),secondary compilation; not SEWA-published; absent from FGIC registry

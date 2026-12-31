@@ -68,6 +68,27 @@ stays visible.
 
 Conversion used throughout: **1 MIGD = 4546.09 m³ d⁻¹**.
 
+### `data/process_split.csv` — capacity by process, one row per plant
+
+The split between multi-stage flash (MSF), multi-effect distillation (MED) and
+reverse osmosis (RO). The registry carries no process field, so this comes from
+the operators:
+
+| Source | Covers |
+|---|---|
+| EWEC *Statistical Report 2025*, "Desalination Capacity by Technology" (2026 table) | Abu Dhabi, per plant |
+| DEWA *Annual Statistics 2025* | Dubai: Jebel Ali 427 MIGD MSF + 63 MIGD SWRO; Palm Jumeirah 5 MIGD SWRO |
+| EtihadWE *Annual Statistical Report 2025* | Ajman, Umm Al Quwain, Ras Al Khaimah |
+| Secondary compilation | Al Layyah only, flagged in the row's `note` |
+
+Columns: `plant`, `emirate`, `msf_m3d`, `med_m3d`, `ro_m3d`, `total_m3d`,
+`source`, `note`. Components sum to `total_m3d` in every row. Scope is
+Gulf-facing; the Fujairah plants are omitted, as they are throughout.
+
+Mirfa and Mirfa 2 are separate rows because they are separate plants: Mirfa is
+thermal (MSF 0.10 + MED 0.14 million m³ d⁻¹) and Mirfa 2 is a standalone RO
+plant (0.55). Merging them misstates the fleet's RO share.
+
 ### `data/registry_missing.csv` — operating facilities absent from the registry
 
 Four facilities that operate but do not appear in the registry at all, carrying
@@ -78,12 +99,13 @@ rather than operator reporting, and is flagged as such in its `source` field.
 
 Python 3 with the standard library; the figure scripts additionally need `numpy`
 and `matplotlib`. Every figure in the paper is produced by one of the scripts
-below, from the files in `data/`. No figure contains generated imagery.
+below, from the files in `data/`, with no value hardcoded in a script. No figure
+contains generated imagery.
 
 | File | Produces |
 |---|---|
 | `analysis.py` | No figures. Haversine distances, single-linkage clustering over merge radii, capacity-weighted exposure. Prints every number quoted in Sections 3.4 and 3.5. |
-| `make_figs.py` | Figure 1 (process mix and scenario loss) and Figure 6 (strategic reserve). |
+| `make_figs.py` | Figure 1 (process mix and scenario loss) and Figure 6 (strategic reserve). Reads `data/process_split.csv`. |
 | `fig3_fix.py` | Figure 3 (resolution against the hazard literature). |
 | `make_figs2.py` | Figure 2 (registry audit), Figure 4 (co-location structure) and Figure 5 (capacity and correlated exposure). |
 
