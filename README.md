@@ -2,9 +2,9 @@
 
 Data, code and figures supporting:
 
-> Lee, D.-H., Kim, J., Yoo, J., Kang, K. *Same event, different loss: technology
-> composition and public-data limits in the correlated outage exposure of the
-> United Arab Emirates desalination fleet.* Submitted to *Desalination*, 2026.
+> Lee, D.-H., Kim, J., Yoo, J., Kang, K. *Same event, different loss: process
+> composition sets the correlated outage exposure of the United Arab Emirates
+> desalination fleet.* Submitted to *Earth's Future*, 2027.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25628993.svg)](https://doi.org/10.5281/zenodo.25628993)
 
@@ -76,19 +76,21 @@ rather than operator reporting, and is flagged as such in its `source` field.
 
 ## Code
 
-Python 3 with the standard library; `make_figs.py` and `fig3_fix.py` additionally
-need `numpy` and `matplotlib`.
+Python 3 with the standard library; the figure scripts additionally need `numpy`
+and `matplotlib`. Every figure in the paper is produced by one of the scripts
+below, from the files in `data/`. No figure contains generated imagery.
 
-| File | Purpose |
+| File | Produces |
 |---|---|
-| `analysis.py` | Haversine distances, single-linkage clustering over merge radii, capacity-weighted exposure. Prints every number quoted in Sections 3.4 and 3.5. |
-| `make_figs.py` | Figures 1, 2, 4, 5 and 6. |
-| `fig3_fix.py` | Figure 3 (resolution comparison). |
+| `analysis.py` | No figures. Haversine distances, single-linkage clustering over merge radii, capacity-weighted exposure. Prints every number quoted in Sections 3.4 and 3.5. |
+| `make_figs.py` | Figure 1 (process mix and scenario loss) and Figure 6 (strategic reserve). |
+| `fig3_fix.py` | Figure 3 (resolution against the hazard literature). |
+| `make_figs2.py` | Figure 2 (registry audit), Figure 4 (co-location structure) and Figure 5 (capacity and correlated exposure). |
 
-Run the analysis from the `data` directory's parent:
+Run from the `code` directory:
 
 ```bash
-cd code && python3 analysis.py
+cd code && python3 analysis.py && python3 make_figs2.py && python3 fig3_fix.py
 ```
 
 Expected output, which reproduces the published values:
