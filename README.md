@@ -83,7 +83,9 @@ the operators:
 
 Columns: `plant`, `emirate`, `msf_m3d`, `med_m3d`, `ro_m3d`, `total_m3d`,
 `source`, `note`. Components sum to `total_m3d` in every row. Scope is
-Gulf-facing; the Fujairah plants are omitted, as they are throughout.
+Gulf-facing; the Fujairah plants are omitted, as they are throughout. They are
+also the two plants whose process split we could not read unambiguously from the
+EWEC table, so no value is asserted for them here.
 
 Mirfa and Mirfa 2 are separate rows because they are separate plants: Mirfa is
 thermal (MSF 0.10 + MED 0.14 million m³ d⁻¹) and Mirfa 2 is a standalone RO
